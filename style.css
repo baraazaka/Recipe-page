@@ -1,0 +1,175 @@
+*{
+    margin: 0;
+
+
+}
+body{
+                font-family: Arial, sans-serif;
+            align-items: center;
+
+}
+main{
+ 
+}
+.continer{
+    background-color:  hsl(30, 18%, 87%);
+    height: 250vh;
+  
+    display: flex;
+
+   
+}
+
+ul {
+    list-style-position: inside;
+    padding: 0;
+}
+.timeSpan {
+    margin-left: 10px;
+}
+ol{
+   list-style-position: inside;
+    padding: 0; 
+
+   
+}
+span{
+    color: rgb(82, 79, 79);
+}
+
+
+.insructionsSpan{
+      margin-left: 10px;
+}
+.ingredientsSpan{
+     margin-left: 10px; 
+}
+p{
+    font-size: 14px;
+    color: black;
+}
+
+h2{
+    color:  hsl(14, 45%, 36%);
+      font-family: 'Georgia', serif;
+           
+            color: #5d493a;
+}
+
+.row{
+    display: flex;
+    flex-direction: column;
+    justify-items: center;
+    gap:30px;
+    background-color:white;
+   margin: auto;
+   width: 40%;
+   padding: 30px;
+   border-radius: 15px;
+   margin: auto;
+}
+.photo{
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.photo img{
+    width: 100%;
+    border-radius: 15px;
+  
+
+}
+
+.hed{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.time{
+    background-color: hsl(330, 100%, 98%);
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    border-radius: 12px;
+    
+}
+
+.time h3{
+    color: hsl(332, 51%, 32%);
+}
+
+.list{
+    display: flex;
+    align-items: flex-start;
+    
+}
+.timeSpan{
+    font-weight: bold;
+}
+.allTime{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.ingredients{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.allIngredients{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: flex-start;
+}
+.insructions{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+.allInsructions{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    
+}
+.insructionsSpan{
+    font-weight: bold;
+}
+
+.nutrition{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}   
+
+.allNSutrition{
+    display: flex;
+    flex-direction: column;
+     column-gap: 20px;
+}
+.list {
+    display: flex;
+   
+    justify-content: space-between;
+    max-width: 400px;
+    margin-left: 20px;
+   
+}
+.allList{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+;
+}
+.value{
+    font-weight: bold;
+    color:  hsl(14, 45%, 36%);
+  
+}
+.list li {
+    text-align: center;
+}
